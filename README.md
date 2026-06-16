@@ -36,5 +36,4 @@ Frontend Developer with 2+ years of experience specializing in React.js, Next.js
 ## 📫 Connect With Me
 
 - LinkedIn: [https://linkedin.com/in/your-linkedin](https://www.linkedin.com/in/atul-baghel417/)
-## - Portfolio: https://your-portfolio.com
 - Email: your-atulbaghel13@gmail.com
